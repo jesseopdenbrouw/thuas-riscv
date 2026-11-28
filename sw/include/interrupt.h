@@ -11,6 +11,10 @@
 
 #include <stdint.h>
 
+#ifdef __cplusplus
+extern "C" {
+#endif
+
 #define TRAP_DIRECT_MODE (0)
 #define TRAP_VECTORED_MODE (1)
 
@@ -97,4 +101,9 @@ typedef struct {
                       "csrw  mie,t0;" \
                       ".option pop" \
                       ::: "t0")
+
+#ifdef __cplusplus
+}
+#endif
+
 #endif

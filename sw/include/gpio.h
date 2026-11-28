@@ -11,14 +11,21 @@
 extern "C" {
 #endif
 
+/* Read the state of a pin, please use only one pin */
 uint32_t gpioa_readpin(uint32_t pins);
+/* Write the state of a pin, multiple pins can be used */
 void gpioa_writepin(uint32_t pins, uint32_t value);
+/* Toggle the state of a pin, multiple pins can be used
+ * Note: pin update is not atomic */
 void gpioa_togglepin(uint32_t pins);
+/* Set the open-drain mode of pins */
 void gpioa_setopendrain(uint32_t);
 
+/* State of a pin */
 #define GPIO_PIN_SET (1UL)
 #define GPIO_PIN_RESET (0UL)
 
+/* The pins */
 #define GPIO_PIN_0  (1UL <<  0UL)
 #define GPIO_PIN_1  (1UL <<  1UL)
 #define GPIO_PIN_2  (1UL <<  2UL)
@@ -52,11 +59,15 @@ void gpioa_setopendrain(uint32_t);
 #define GPIO_PIN_30 (1UL << 30UL)
 #define GPIO_PIN_31 (1UL << 31UL)
 
+/* All pins */
 #define GPIO_PIN_ALL (0xffffffffUL)
 
+/* External input interrupt */
 #define GPIO_EXTC_EDGE_RISING (1 << 1)
 #define GPIO_EXTC_EDGE_FALLING (2 << 1)
 #define GPIO_EXTC_EDGE_BOTH (3 << 1)
+
+/* Set pin and edge */
 #define gpioa_set_extc(A, B) \
 	GPIOA->EXTC = ((((A) & 0x1f) << 3) | (B))
 

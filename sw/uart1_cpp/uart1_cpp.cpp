@@ -19,22 +19,24 @@ class Uart
 {
 	protected:
 		Uart();
+		virtual void putc(char c) const = 0;
 	public:
 		Uart(Uart const &) = delete;
 		Uart &operator=(Uart const &) = delete;
-		static Uart& getUart1();
-		virtual void putchar(char c) const = 0;
+		static Uart& getUart1(uint32_t baudrate);
 		void print(const char* s) const;
+		void print(const char c) const;
+		void print(const int i) const;
 };
 
 /* UART1 class */
 class Uart1: public Uart
 {
 	private:
-		Uart1();
+		explicit Uart1(uint32_t baudrate);
     	friend class Uart;
-	public:
-		virtual void putchar(char c) const override;
+	protected:
+		virtual void putc(char c) const override;
 };
 
 /* Generic init code */
@@ -43,22 +45,22 @@ Uart::Uart()
 }
 
 /* Get UART1 instance */
-Uart& Uart::getUart1()
+Uart& Uart::getUart1(uint32_t baudrate)
 {
-	static Uart1 uart1;
+	static Uart1 uart1(baudrate);
 	return uart1;
 }
 
-Uart1::Uart1()
+Uart1::Uart1(uint32_t baudrate)
 {
 	uint32_t speed = csr_read(0xfc1);
 	speed = (speed == 0) ? F_CPU : speed;
-	UART1->BAUD = speed/BAUD_RATE - 1;
+	UART1->BAUD = speed/baudrate - 1;
 	UART1->CTRL = UART_CTRL_EN;
 }
 
 /* Prints a character to the UART1 */
-void Uart1::putchar(char c) const
+void Uart1::putc(char c) const
 {
         /* Transmit data */
         UART1->DATA = (uint8_t) c;
@@ -70,20 +72,35 @@ void Uart1::putchar(char c) const
 /* Prints a string */
 void Uart::print(const char *s) const
 {
-	if (s == NULL) {
+	if (s == nullptr) {
 		return;
 	}
 
 	while (*s != '\0') {
-		putchar(*s++);
+		putc(*s++);
 	}
 }
 
+/* Prints a character */
+void Uart::print(const char c) const
+{
+	putc(c);
+}
+
+/* Prints an integer */
+void Uart::print(const int i) const
+{
+	printdec(i);
+}
 
 int main(void)
 {
-	Uart& uart1 = Uart::getUart1();
+	Uart& uart1 = Uart::getUart1(115200);
 
 	uart1.print("Hello using C++\r\n");
+	uart1.print('@');
+	uart1.print("\r\n");
+	uart1.print(1234567);
+	uart1.print("\r\n");
 }
 

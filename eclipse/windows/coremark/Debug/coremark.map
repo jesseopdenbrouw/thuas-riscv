@@ -157,6 +157,8 @@ Discarded input sections
  .group         0x00000000        0xc ./src/core_list_join.o
  .group         0x00000000        0xc ./src/core_list_join.o
  .group         0x00000000        0xc ./src/core_list_join.o
+ .group         0x00000000        0xc ./src/core_list_join.o
+ .group         0x00000000        0xc ./src/core_list_join.o
  .text          0x00000000        0x0 ./src/core_list_join.o
  .data          0x00000000        0x0 ./src/core_list_join.o
  .bss           0x00000000        0x0 ./src/core_list_join.o
@@ -177,6 +179,8 @@ Discarded input sections
                 0x00000000       0x24 ./src/core_list_join.o
  .text.core_list_mergesort
                 0x00000000      0x1b0 ./src/core_list_join.o
+ .group         0x00000000        0xc ./src/core_main.o
+ .group         0x00000000        0xc ./src/core_main.o
  .group         0x00000000        0xc ./src/core_main.o
  .group         0x00000000        0xc ./src/core_main.o
  .group         0x00000000        0xc ./src/core_main.o
@@ -270,9 +274,9 @@ Discarded input sections
  .debug_macro   0x00000000      0x103 ./src/core_main.o
  .debug_macro   0x00000000       0x6a ./src/core_main.o
  .debug_macro   0x00000000      0x1df ./src/core_main.o
- .debug_macro   0x00000000      0x1ec ./src/core_main.o
+ .debug_macro   0x00000000      0x216 ./src/core_main.o
  .debug_macro   0x00000000       0x22 ./src/core_main.o
- .debug_macro   0x00000000       0xdc ./src/core_main.o
+ .debug_macro   0x00000000       0xf4 ./src/core_main.o
  .debug_macro   0x00000000       0x7c ./src/core_main.o
  .debug_macro   0x00000000       0x10 ./src/core_main.o
  .debug_macro   0x00000000      0x242 ./src/core_main.o
@@ -299,15 +303,19 @@ Discarded input sections
  .debug_macro   0x00000000       0x35 ./src/core_main.o
  .debug_macro   0x00000000      0x132 ./src/core_main.o
  .debug_macro   0x00000000       0xce ./src/core_main.o
- .debug_macro   0x00000000       0xed ./src/core_main.o
+ .debug_macro   0x00000000      0x10e ./src/core_main.o
  .debug_macro   0x00000000       0x46 ./src/core_main.o
  .debug_macro   0x00000000       0x76 ./src/core_main.o
  .debug_macro   0x00000000       0x64 ./src/core_main.o
  .debug_macro   0x00000000       0x1c ./src/core_main.o
  .debug_macro   0x00000000       0x28 ./src/core_main.o
  .debug_macro   0x00000000       0x28 ./src/core_main.o
+ .debug_macro   0x00000000       0x46 ./src/core_main.o
+ .debug_macro   0x00000000       0x3a ./src/core_main.o
  .debug_macro   0x00000000       0x91 ./src/core_main.o
  .debug_macro   0x00000000       0x34 ./src/core_main.o
+ .group         0x00000000        0xc ./src/core_matrix.o
+ .group         0x00000000        0xc ./src/core_matrix.o
  .group         0x00000000        0xc ./src/core_matrix.o
  .group         0x00000000        0xc ./src/core_matrix.o
  .group         0x00000000        0xc ./src/core_matrix.o
@@ -409,9 +417,9 @@ Discarded input sections
  .debug_macro   0x00000000      0x103 ./src/core_matrix.o
  .debug_macro   0x00000000       0x6a ./src/core_matrix.o
  .debug_macro   0x00000000      0x1df ./src/core_matrix.o
- .debug_macro   0x00000000      0x1ec ./src/core_matrix.o
+ .debug_macro   0x00000000      0x216 ./src/core_matrix.o
  .debug_macro   0x00000000       0x22 ./src/core_matrix.o
- .debug_macro   0x00000000       0xdc ./src/core_matrix.o
+ .debug_macro   0x00000000       0xf4 ./src/core_matrix.o
  .debug_macro   0x00000000       0x7c ./src/core_matrix.o
  .debug_macro   0x00000000       0x10 ./src/core_matrix.o
  .debug_macro   0x00000000      0x242 ./src/core_matrix.o
@@ -438,15 +446,19 @@ Discarded input sections
  .debug_macro   0x00000000       0x35 ./src/core_matrix.o
  .debug_macro   0x00000000      0x132 ./src/core_matrix.o
  .debug_macro   0x00000000       0xce ./src/core_matrix.o
- .debug_macro   0x00000000       0xed ./src/core_matrix.o
+ .debug_macro   0x00000000      0x10e ./src/core_matrix.o
  .debug_macro   0x00000000       0x46 ./src/core_matrix.o
  .debug_macro   0x00000000       0x76 ./src/core_matrix.o
  .debug_macro   0x00000000       0x64 ./src/core_matrix.o
  .debug_macro   0x00000000       0x1c ./src/core_matrix.o
  .debug_macro   0x00000000       0x28 ./src/core_matrix.o
  .debug_macro   0x00000000       0x28 ./src/core_matrix.o
+ .debug_macro   0x00000000       0x46 ./src/core_matrix.o
+ .debug_macro   0x00000000       0x3a ./src/core_matrix.o
  .debug_macro   0x00000000       0x91 ./src/core_matrix.o
  .debug_macro   0x00000000       0x34 ./src/core_matrix.o
+ .group         0x00000000        0xc ./src/core_portme.o
+ .group         0x00000000        0xc ./src/core_portme.o
  .group         0x00000000        0xc ./src/core_portme.o
  .group         0x00000000        0xc ./src/core_portme.o
  .group         0x00000000        0xc ./src/core_portme.o
@@ -538,9 +550,9 @@ Discarded input sections
  .debug_macro   0x00000000      0x103 ./src/core_portme.o
  .debug_macro   0x00000000       0x6a ./src/core_portme.o
  .debug_macro   0x00000000      0x1df ./src/core_portme.o
- .debug_macro   0x00000000      0x1ec ./src/core_portme.o
+ .debug_macro   0x00000000      0x216 ./src/core_portme.o
  .debug_macro   0x00000000       0x22 ./src/core_portme.o
- .debug_macro   0x00000000       0xdc ./src/core_portme.o
+ .debug_macro   0x00000000       0xf4 ./src/core_portme.o
  .debug_macro   0x00000000       0x7c ./src/core_portme.o
  .debug_macro   0x00000000       0x10 ./src/core_portme.o
  .debug_macro   0x00000000      0x242 ./src/core_portme.o
@@ -567,15 +579,19 @@ Discarded input sections
  .debug_macro   0x00000000       0x35 ./src/core_portme.o
  .debug_macro   0x00000000      0x132 ./src/core_portme.o
  .debug_macro   0x00000000       0xce ./src/core_portme.o
- .debug_macro   0x00000000       0xed ./src/core_portme.o
+ .debug_macro   0x00000000      0x10e ./src/core_portme.o
  .debug_macro   0x00000000       0x46 ./src/core_portme.o
  .debug_macro   0x00000000       0x76 ./src/core_portme.o
  .debug_macro   0x00000000       0x64 ./src/core_portme.o
  .debug_macro   0x00000000       0x1c ./src/core_portme.o
  .debug_macro   0x00000000       0x28 ./src/core_portme.o
  .debug_macro   0x00000000       0x28 ./src/core_portme.o
+ .debug_macro   0x00000000       0x46 ./src/core_portme.o
+ .debug_macro   0x00000000       0x3a ./src/core_portme.o
  .debug_macro   0x00000000       0x91 ./src/core_portme.o
  .debug_macro   0x00000000       0x34 ./src/core_portme.o
+ .group         0x00000000        0xc ./src/core_state.o
+ .group         0x00000000        0xc ./src/core_state.o
  .group         0x00000000        0xc ./src/core_state.o
  .group         0x00000000        0xc ./src/core_state.o
  .group         0x00000000        0xc ./src/core_state.o
@@ -665,9 +681,9 @@ Discarded input sections
  .debug_macro   0x00000000      0x103 ./src/core_state.o
  .debug_macro   0x00000000       0x6a ./src/core_state.o
  .debug_macro   0x00000000      0x1df ./src/core_state.o
- .debug_macro   0x00000000      0x1ec ./src/core_state.o
+ .debug_macro   0x00000000      0x216 ./src/core_state.o
  .debug_macro   0x00000000       0x22 ./src/core_state.o
- .debug_macro   0x00000000       0xdc ./src/core_state.o
+ .debug_macro   0x00000000       0xf4 ./src/core_state.o
  .debug_macro   0x00000000       0x7c ./src/core_state.o
  .debug_macro   0x00000000       0x10 ./src/core_state.o
  .debug_macro   0x00000000      0x242 ./src/core_state.o
@@ -694,15 +710,19 @@ Discarded input sections
  .debug_macro   0x00000000       0x35 ./src/core_state.o
  .debug_macro   0x00000000      0x132 ./src/core_state.o
  .debug_macro   0x00000000       0xce ./src/core_state.o
- .debug_macro   0x00000000       0xed ./src/core_state.o
+ .debug_macro   0x00000000      0x10e ./src/core_state.o
  .debug_macro   0x00000000       0x46 ./src/core_state.o
  .debug_macro   0x00000000       0x76 ./src/core_state.o
  .debug_macro   0x00000000       0x64 ./src/core_state.o
  .debug_macro   0x00000000       0x1c ./src/core_state.o
  .debug_macro   0x00000000       0x28 ./src/core_state.o
  .debug_macro   0x00000000       0x28 ./src/core_state.o
+ .debug_macro   0x00000000       0x46 ./src/core_state.o
+ .debug_macro   0x00000000       0x3a ./src/core_state.o
  .debug_macro   0x00000000       0x91 ./src/core_state.o
  .debug_macro   0x00000000       0x34 ./src/core_state.o
+ .group         0x00000000        0xc ./src/core_util.o
+ .group         0x00000000        0xc ./src/core_util.o
  .group         0x00000000        0xc ./src/core_util.o
  .group         0x00000000        0xc ./src/core_util.o
  .group         0x00000000        0xc ./src/core_util.o
@@ -793,9 +813,9 @@ Discarded input sections
  .debug_macro   0x00000000      0x103 ./src/core_util.o
  .debug_macro   0x00000000       0x6a ./src/core_util.o
  .debug_macro   0x00000000      0x1df ./src/core_util.o
- .debug_macro   0x00000000      0x1ec ./src/core_util.o
+ .debug_macro   0x00000000      0x216 ./src/core_util.o
  .debug_macro   0x00000000       0x22 ./src/core_util.o
- .debug_macro   0x00000000       0xdc ./src/core_util.o
+ .debug_macro   0x00000000       0xf4 ./src/core_util.o
  .debug_macro   0x00000000       0x7c ./src/core_util.o
  .debug_macro   0x00000000       0x10 ./src/core_util.o
  .debug_macro   0x00000000      0x242 ./src/core_util.o
@@ -822,13 +842,15 @@ Discarded input sections
  .debug_macro   0x00000000       0x35 ./src/core_util.o
  .debug_macro   0x00000000      0x132 ./src/core_util.o
  .debug_macro   0x00000000       0xce ./src/core_util.o
- .debug_macro   0x00000000       0xed ./src/core_util.o
+ .debug_macro   0x00000000      0x10e ./src/core_util.o
  .debug_macro   0x00000000       0x46 ./src/core_util.o
  .debug_macro   0x00000000       0x76 ./src/core_util.o
  .debug_macro   0x00000000       0x64 ./src/core_util.o
  .debug_macro   0x00000000       0x1c ./src/core_util.o
  .debug_macro   0x00000000       0x28 ./src/core_util.o
  .debug_macro   0x00000000       0x28 ./src/core_util.o
+ .debug_macro   0x00000000       0x46 ./src/core_util.o
+ .debug_macro   0x00000000       0x3a ./src/core_util.o
  .debug_macro   0x00000000       0x91 ./src/core_util.o
  .debug_macro   0x00000000       0x34 ./src/core_util.o
  .group         0x00000000        0xc ./src/cvt.o
@@ -933,6 +955,8 @@ Discarded input sections
  .group         0x00000000        0xc ./src/ee_printf.o
  .group         0x00000000        0xc ./src/ee_printf.o
  .group         0x00000000        0xc ./src/ee_printf.o
+ .group         0x00000000        0xc ./src/ee_printf.o
+ .group         0x00000000        0xc ./src/ee_printf.o
  .text          0x00000000        0x0 ./src/ee_printf.o
  .data          0x00000000        0x0 ./src/ee_printf.o
  .bss           0x00000000        0x0 ./src/ee_printf.o
@@ -962,9 +986,9 @@ Discarded input sections
  .debug_macro   0x00000000      0x103 ./src/ee_printf.o
  .debug_macro   0x00000000       0x6a ./src/ee_printf.o
  .debug_macro   0x00000000      0x1df ./src/ee_printf.o
- .debug_macro   0x00000000      0x1ec ./src/ee_printf.o
+ .debug_macro   0x00000000      0x216 ./src/ee_printf.o
  .debug_macro   0x00000000       0x22 ./src/ee_printf.o
- .debug_macro   0x00000000       0xdc ./src/ee_printf.o
+ .debug_macro   0x00000000       0xf4 ./src/ee_printf.o
  .debug_macro   0x00000000       0x7c ./src/ee_printf.o
  .debug_macro   0x00000000       0x10 ./src/ee_printf.o
  .debug_macro   0x00000000      0x242 ./src/ee_printf.o
@@ -991,13 +1015,15 @@ Discarded input sections
  .debug_macro   0x00000000       0x35 ./src/ee_printf.o
  .debug_macro   0x00000000      0x132 ./src/ee_printf.o
  .debug_macro   0x00000000       0xce ./src/ee_printf.o
- .debug_macro   0x00000000       0xed ./src/ee_printf.o
+ .debug_macro   0x00000000      0x10e ./src/ee_printf.o
  .debug_macro   0x00000000       0x46 ./src/ee_printf.o
  .debug_macro   0x00000000       0x76 ./src/ee_printf.o
  .debug_macro   0x00000000       0x64 ./src/ee_printf.o
  .debug_macro   0x00000000       0x1c ./src/ee_printf.o
  .debug_macro   0x00000000       0x28 ./src/ee_printf.o
  .debug_macro   0x00000000       0x28 ./src/ee_printf.o
+ .debug_macro   0x00000000       0x46 ./src/ee_printf.o
+ .debug_macro   0x00000000       0x3a ./src/ee_printf.o
  .debug_macro   0x00000000       0x91 ./src/ee_printf.o
  .debug_macro   0x00000000       0x34 ./src/ee_printf.o
  .group         0x00000000        0xc ./lib/wdt/wdt_init.o
@@ -14469,213 +14495,215 @@ OUTPUT(coremark.elf elf32-littleriscv)
  .debug_rnglists
                 0x00001056      0x3a7 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(subdf3.o)
 
-.debug_macro    0x00000000     0x5520
- .debug_macro   0x00000000      0x2f7 ./src/core_list_join.o
- .debug_macro   0x000002f7      0x81a ./src/core_list_join.o
- .debug_macro   0x00000b11       0x2e ./src/core_list_join.o
- .debug_macro   0x00000b3f       0x19 ./src/core_list_join.o
- .debug_macro   0x00000b58       0x22 ./src/core_list_join.o
- .debug_macro   0x00000b7a       0x68 ./src/core_list_join.o
- .debug_macro   0x00000be2       0x94 ./src/core_list_join.o
- .debug_macro   0x00000c76       0x3b ./src/core_list_join.o
- .debug_macro   0x00000cb1       0x34 ./src/core_list_join.o
- .debug_macro   0x00000ce5       0x16 ./src/core_list_join.o
- .debug_macro   0x00000cfb      0x11c ./src/core_list_join.o
- .debug_macro   0x00000e17       0x9b ./src/core_list_join.o
- .debug_macro   0x00000eb2       0x57 ./src/core_list_join.o
- .debug_macro   0x00000f09      0x364 ./src/core_list_join.o
- .debug_macro   0x0000126d       0x16 ./src/core_list_join.o
- .debug_macro   0x00001283       0x4a ./src/core_list_join.o
- .debug_macro   0x000012cd       0x34 ./src/core_list_join.o
- .debug_macro   0x00001301       0x10 ./src/core_list_join.o
- .debug_macro   0x00001311       0x58 ./src/core_list_join.o
- .debug_macro   0x00001369      0x1e5 ./src/core_list_join.o
- .debug_macro   0x0000154e       0x16 ./src/core_list_join.o
- .debug_macro   0x00001564       0x29 ./src/core_list_join.o
- .debug_macro   0x0000158d      0x103 ./src/core_list_join.o
- .debug_macro   0x00001690       0x6a ./src/core_list_join.o
- .debug_macro   0x000016fa      0x1df ./src/core_list_join.o
- .debug_macro   0x000018d9      0x1ec ./src/core_list_join.o
- .debug_macro   0x00001ac5       0x22 ./src/core_list_join.o
- .debug_macro   0x00001ae7       0xdc ./src/core_list_join.o
- .debug_macro   0x00001bc3       0x7c ./src/core_list_join.o
- .debug_macro   0x00001c3f       0x10 ./src/core_list_join.o
- .debug_macro   0x00001c4f      0x242 ./src/core_list_join.o
- .debug_macro   0x00001e91       0x1c ./src/core_list_join.o
- .debug_macro   0x00001ead       0x3c ./src/core_list_join.o
- .debug_macro   0x00001ee9       0x10 ./src/core_list_join.o
- .debug_macro   0x00001ef9       0x1c ./src/core_list_join.o
- .debug_macro   0x00001f15       0x16 ./src/core_list_join.o
- .debug_macro   0x00001f2b      0x170 ./src/core_list_join.o
- .debug_macro   0x0000209b       0x10 ./src/core_list_join.o
- .debug_macro   0x000020ab       0x1c ./src/core_list_join.o
- .debug_macro   0x000020c7       0x52 ./src/core_list_join.o
- .debug_macro   0x00002119       0x22 ./src/core_list_join.o
- .debug_macro   0x0000213b       0x10 ./src/core_list_join.o
- .debug_macro   0x0000214b       0x52 ./src/core_list_join.o
- .debug_macro   0x0000219d       0xc1 ./src/core_list_join.o
- .debug_macro   0x0000225e       0x1c ./src/core_list_join.o
- .debug_macro   0x0000227a       0x3d ./src/core_list_join.o
- .debug_macro   0x000022b7      0x18a ./src/core_list_join.o
- .debug_macro   0x00002441       0x16 ./src/core_list_join.o
- .debug_macro   0x00002457       0x16 ./src/core_list_join.o
- .debug_macro   0x0000246d       0x10 ./src/core_list_join.o
- .debug_macro   0x0000247d       0x10 ./src/core_list_join.o
- .debug_macro   0x0000248d       0x35 ./src/core_list_join.o
- .debug_macro   0x000024c2      0x132 ./src/core_list_join.o
- .debug_macro   0x000025f4       0xce ./src/core_list_join.o
- .debug_macro   0x000026c2       0xed ./src/core_list_join.o
- .debug_macro   0x000027af       0x46 ./src/core_list_join.o
- .debug_macro   0x000027f5       0x76 ./src/core_list_join.o
- .debug_macro   0x0000286b       0x64 ./src/core_list_join.o
- .debug_macro   0x000028cf       0x1c ./src/core_list_join.o
- .debug_macro   0x000028eb       0x28 ./src/core_list_join.o
- .debug_macro   0x00002913       0x28 ./src/core_list_join.o
- .debug_macro   0x0000293b       0x91 ./src/core_list_join.o
- .debug_macro   0x000029cc       0x34 ./src/core_list_join.o
- .debug_macro   0x00002a00      0x2fd ./src/core_main.o
- .debug_macro   0x00002cfd      0x30f ./src/core_matrix.o
- .debug_macro   0x0000300c      0x31b ./src/core_portme.o
- .debug_macro   0x00003327      0x2f7 ./src/core_state.o
- .debug_macro   0x0000361e      0x2f7 ./src/core_util.o
- .debug_macro   0x00003915       0xd9 ./src/cvt.o
- .debug_macro   0x000039ee      0x190 ./src/cvt.o
- .debug_macro   0x00003b7e      0x19b ./src/cvt.o
- .debug_macro   0x00003d19      0x330 ./src/ee_printf.o
- .debug_macro   0x00004049       0x4c ./src/ee_printf.o
- .debug_macro   0x00004095      0x2d6 ./lib/uart/uart1_init.o
- .debug_macro   0x0000436b      0x2ca ./lib/uart/uart1_printulonglong.o
- .debug_macro   0x00004635      0x2fb ./lib/uart/uart1_putc.o
- .debug_macro   0x00004930      0x2fb ./lib/uart/uart1_puts.o
- .debug_macro   0x00004c2b       0x11 ./lib/syscalls/sys_exit.o
- .debug_macro   0x00004c3c       0x63 ./lib/csr/csr_get_cycle.o
- .debug_macro   0x00004c9f       0x63 ./lib/csr/csr_get_instret.o
- .debug_macro   0x00004d02      0x20f ./crt/startup.o
- .debug_macro   0x00004f11       0x10 ./crt/startup.o
- .debug_macro   0x00004f21       0x16 ./crt/startup.o
- .debug_macro   0x00004f37       0xcf ./crt/startup.o
- .debug_macro   0x00005006      0x51a ./crt/startup.o
+.debug_macro    0x00000000     0x5681
+ .debug_macro   0x00000000      0x309 ./src/core_list_join.o
+ .debug_macro   0x00000309      0x81a ./src/core_list_join.o
+ .debug_macro   0x00000b23       0x2e ./src/core_list_join.o
+ .debug_macro   0x00000b51       0x19 ./src/core_list_join.o
+ .debug_macro   0x00000b6a       0x22 ./src/core_list_join.o
+ .debug_macro   0x00000b8c       0x68 ./src/core_list_join.o
+ .debug_macro   0x00000bf4       0x94 ./src/core_list_join.o
+ .debug_macro   0x00000c88       0x3b ./src/core_list_join.o
+ .debug_macro   0x00000cc3       0x34 ./src/core_list_join.o
+ .debug_macro   0x00000cf7       0x16 ./src/core_list_join.o
+ .debug_macro   0x00000d0d      0x11c ./src/core_list_join.o
+ .debug_macro   0x00000e29       0x9b ./src/core_list_join.o
+ .debug_macro   0x00000ec4       0x57 ./src/core_list_join.o
+ .debug_macro   0x00000f1b      0x364 ./src/core_list_join.o
+ .debug_macro   0x0000127f       0x16 ./src/core_list_join.o
+ .debug_macro   0x00001295       0x4a ./src/core_list_join.o
+ .debug_macro   0x000012df       0x34 ./src/core_list_join.o
+ .debug_macro   0x00001313       0x10 ./src/core_list_join.o
+ .debug_macro   0x00001323       0x58 ./src/core_list_join.o
+ .debug_macro   0x0000137b      0x1e5 ./src/core_list_join.o
+ .debug_macro   0x00001560       0x16 ./src/core_list_join.o
+ .debug_macro   0x00001576       0x29 ./src/core_list_join.o
+ .debug_macro   0x0000159f      0x103 ./src/core_list_join.o
+ .debug_macro   0x000016a2       0x6a ./src/core_list_join.o
+ .debug_macro   0x0000170c      0x1df ./src/core_list_join.o
+ .debug_macro   0x000018eb      0x216 ./src/core_list_join.o
+ .debug_macro   0x00001b01       0x22 ./src/core_list_join.o
+ .debug_macro   0x00001b23       0xf4 ./src/core_list_join.o
+ .debug_macro   0x00001c17       0x7c ./src/core_list_join.o
+ .debug_macro   0x00001c93       0x10 ./src/core_list_join.o
+ .debug_macro   0x00001ca3      0x242 ./src/core_list_join.o
+ .debug_macro   0x00001ee5       0x1c ./src/core_list_join.o
+ .debug_macro   0x00001f01       0x3c ./src/core_list_join.o
+ .debug_macro   0x00001f3d       0x10 ./src/core_list_join.o
+ .debug_macro   0x00001f4d       0x1c ./src/core_list_join.o
+ .debug_macro   0x00001f69       0x16 ./src/core_list_join.o
+ .debug_macro   0x00001f7f      0x170 ./src/core_list_join.o
+ .debug_macro   0x000020ef       0x10 ./src/core_list_join.o
+ .debug_macro   0x000020ff       0x1c ./src/core_list_join.o
+ .debug_macro   0x0000211b       0x52 ./src/core_list_join.o
+ .debug_macro   0x0000216d       0x22 ./src/core_list_join.o
+ .debug_macro   0x0000218f       0x10 ./src/core_list_join.o
+ .debug_macro   0x0000219f       0x52 ./src/core_list_join.o
+ .debug_macro   0x000021f1       0xc1 ./src/core_list_join.o
+ .debug_macro   0x000022b2       0x1c ./src/core_list_join.o
+ .debug_macro   0x000022ce       0x3d ./src/core_list_join.o
+ .debug_macro   0x0000230b      0x18a ./src/core_list_join.o
+ .debug_macro   0x00002495       0x16 ./src/core_list_join.o
+ .debug_macro   0x000024ab       0x16 ./src/core_list_join.o
+ .debug_macro   0x000024c1       0x10 ./src/core_list_join.o
+ .debug_macro   0x000024d1       0x10 ./src/core_list_join.o
+ .debug_macro   0x000024e1       0x35 ./src/core_list_join.o
+ .debug_macro   0x00002516      0x132 ./src/core_list_join.o
+ .debug_macro   0x00002648       0xce ./src/core_list_join.o
+ .debug_macro   0x00002716      0x10e ./src/core_list_join.o
+ .debug_macro   0x00002824       0x46 ./src/core_list_join.o
+ .debug_macro   0x0000286a       0x76 ./src/core_list_join.o
+ .debug_macro   0x000028e0       0x64 ./src/core_list_join.o
+ .debug_macro   0x00002944       0x1c ./src/core_list_join.o
+ .debug_macro   0x00002960       0x28 ./src/core_list_join.o
+ .debug_macro   0x00002988       0x28 ./src/core_list_join.o
+ .debug_macro   0x000029b0       0x46 ./src/core_list_join.o
+ .debug_macro   0x000029f6       0x3a ./src/core_list_join.o
+ .debug_macro   0x00002a30       0x91 ./src/core_list_join.o
+ .debug_macro   0x00002ac1       0x34 ./src/core_list_join.o
+ .debug_macro   0x00002af5      0x30f ./src/core_main.o
+ .debug_macro   0x00002e04      0x321 ./src/core_matrix.o
+ .debug_macro   0x00003125      0x32d ./src/core_portme.o
+ .debug_macro   0x00003452      0x309 ./src/core_state.o
+ .debug_macro   0x0000375b      0x309 ./src/core_util.o
+ .debug_macro   0x00003a64       0xd9 ./src/cvt.o
+ .debug_macro   0x00003b3d      0x190 ./src/cvt.o
+ .debug_macro   0x00003ccd      0x19b ./src/cvt.o
+ .debug_macro   0x00003e68      0x342 ./src/ee_printf.o
+ .debug_macro   0x000041aa       0x4c ./src/ee_printf.o
+ .debug_macro   0x000041f6      0x2d6 ./lib/uart/uart1_init.o
+ .debug_macro   0x000044cc      0x2ca ./lib/uart/uart1_printulonglong.o
+ .debug_macro   0x00004796      0x2fb ./lib/uart/uart1_putc.o
+ .debug_macro   0x00004a91      0x2fb ./lib/uart/uart1_puts.o
+ .debug_macro   0x00004d8c       0x11 ./lib/syscalls/sys_exit.o
+ .debug_macro   0x00004d9d       0x63 ./lib/csr/csr_get_cycle.o
+ .debug_macro   0x00004e00       0x63 ./lib/csr/csr_get_instret.o
+ .debug_macro   0x00004e63      0x20f ./crt/startup.o
+ .debug_macro   0x00005072       0x10 ./crt/startup.o
+ .debug_macro   0x00005082       0x16 ./crt/startup.o
+ .debug_macro   0x00005098       0xcf ./crt/startup.o
+ .debug_macro   0x00005167      0x51a ./crt/startup.o
 
-.debug_line     0x00000000    0x1489f
- .debug_line    0x00000000     0x241b ./src/core_list_join.o
- .debug_line    0x0000241b     0x13f3 ./src/core_main.o
- .debug_line    0x0000380e     0x177d ./src/core_matrix.o
- .debug_line    0x00004f8b      0x51c ./src/core_portme.o
- .debug_line    0x000054a7     0x117d ./src/core_state.o
- .debug_line    0x00006624      0x679 ./src/core_util.o
- .debug_line    0x00006c9d      0x8a2 ./src/cvt.o
- .debug_line    0x0000753f     0x2831 ./src/ee_printf.o
- .debug_line    0x00009d70      0x219 ./lib/uart/uart1_init.o
- .debug_line    0x00009f89      0x255 ./lib/uart/uart1_printulonglong.o
- .debug_line    0x0000a1de      0x1df ./lib/uart/uart1_putc.o
- .debug_line    0x0000a3bd      0x1f9 ./lib/uart/uart1_puts.o
- .debug_line    0x0000a5b6       0x5a ./lib/syscalls/sys_exit.o
- .debug_line    0x0000a610       0xac ./lib/csr/csr_get_cycle.o
- .debug_line    0x0000a6bc       0xac ./lib/csr/csr_get_instret.o
- .debug_line    0x0000a768      0x1a9 ./crt/startup.o
- .debug_line    0x0000a911     0x2935 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(adddf3.o)
- .debug_line    0x0000d246     0x19eb C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(divdf3.o)
- .debug_line    0x0000ec31      0x263 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(eqdf2.o)
- .debug_line    0x0000ee94      0x428 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(gedf2.o)
- .debug_line    0x0000f2bc      0x43a C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(ledf2.o)
- .debug_line    0x0000f6f6     0x14e3 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(muldf3.o)
- .debug_line    0x00010bd9      0x29b C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(fixdfsi.o)
- .debug_line    0x00010e74      0x1e1 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(fixunsdfsi.o)
- .debug_line    0x00011055      0x30b C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(floatunsidf.o)
- .debug_line    0x00011360      0x2b1 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(fixunsdfdi.o)
- .debug_line    0x00011611      0x740 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(floatundidf.o)
- .debug_line    0x00011d51       0x49 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(_clz.o)
- .debug_line    0x00011d9a      0x15f C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(_clzsi2.o)
- .debug_line    0x00011ef9     0x29a6 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(subdf3.o)
+.debug_line     0x00000000    0x148e5
+ .debug_line    0x00000000     0x2425 ./src/core_list_join.o
+ .debug_line    0x00002425     0x13fd ./src/core_main.o
+ .debug_line    0x00003822     0x1787 ./src/core_matrix.o
+ .debug_line    0x00004fa9      0x526 ./src/core_portme.o
+ .debug_line    0x000054cf     0x1187 ./src/core_state.o
+ .debug_line    0x00006656      0x683 ./src/core_util.o
+ .debug_line    0x00006cd9      0x8a2 ./src/cvt.o
+ .debug_line    0x0000757b     0x283b ./src/ee_printf.o
+ .debug_line    0x00009db6      0x219 ./lib/uart/uart1_init.o
+ .debug_line    0x00009fcf      0x255 ./lib/uart/uart1_printulonglong.o
+ .debug_line    0x0000a224      0x1df ./lib/uart/uart1_putc.o
+ .debug_line    0x0000a403      0x1f9 ./lib/uart/uart1_puts.o
+ .debug_line    0x0000a5fc       0x5a ./lib/syscalls/sys_exit.o
+ .debug_line    0x0000a656       0xac ./lib/csr/csr_get_cycle.o
+ .debug_line    0x0000a702       0xac ./lib/csr/csr_get_instret.o
+ .debug_line    0x0000a7ae      0x1a9 ./crt/startup.o
+ .debug_line    0x0000a957     0x2935 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(adddf3.o)
+ .debug_line    0x0000d28c     0x19eb C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(divdf3.o)
+ .debug_line    0x0000ec77      0x263 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(eqdf2.o)
+ .debug_line    0x0000eeda      0x428 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(gedf2.o)
+ .debug_line    0x0000f302      0x43a C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(ledf2.o)
+ .debug_line    0x0000f73c     0x14e3 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(muldf3.o)
+ .debug_line    0x00010c1f      0x29b C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(fixdfsi.o)
+ .debug_line    0x00010eba      0x1e1 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(fixunsdfsi.o)
+ .debug_line    0x0001109b      0x30b C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(floatunsidf.o)
+ .debug_line    0x000113a6      0x2b1 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(fixunsdfdi.o)
+ .debug_line    0x00011657      0x740 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(floatundidf.o)
+ .debug_line    0x00011d97       0x49 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(_clz.o)
+ .debug_line    0x00011de0      0x15f C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(_clzsi2.o)
+ .debug_line    0x00011f3f     0x29a6 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(subdf3.o)
 
-.debug_str      0x00000000     0xee5a
- .debug_str     0x00000000     0xee5a ./src/core_list_join.o
-                               0xb7ba (size before relaxing)
- .debug_str     0x0000ee5a        0x0 ./src/core_main.o
-                               0xb7ae (size before relaxing)
- .debug_str     0x0000ee5a        0x0 ./src/core_matrix.o
-                               0xb66b (size before relaxing)
- .debug_str     0x0000ee5a        0x0 ./src/core_portme.o
-                               0xb75e (size before relaxing)
- .debug_str     0x0000ee5a        0x0 ./src/core_state.o
-                               0xb62e (size before relaxing)
- .debug_str     0x0000ee5a        0x0 ./src/core_util.o
-                               0xb570 (size before relaxing)
- .debug_str     0x0000ee5a        0x0 ./src/cvt.o
+.debug_str      0x00000000     0xe96b
+ .debug_str     0x00000000     0xe96b ./src/core_list_join.o
+                               0xbb7f (size before relaxing)
+ .debug_str     0x0000e96b        0x0 ./src/core_main.o
+                               0xbb73 (size before relaxing)
+ .debug_str     0x0000e96b        0x0 ./src/core_matrix.o
+                               0xba30 (size before relaxing)
+ .debug_str     0x0000e96b        0x0 ./src/core_portme.o
+                               0xbb23 (size before relaxing)
+ .debug_str     0x0000e96b        0x0 ./src/core_state.o
+                               0xb9f3 (size before relaxing)
+ .debug_str     0x0000e96b        0x0 ./src/core_util.o
+                               0xb935 (size before relaxing)
+ .debug_str     0x0000e96b        0x0 ./src/cvt.o
                                0x64b1 (size before relaxing)
- .debug_str     0x0000ee5a        0x0 ./src/ee_printf.o
-                               0xb7a3 (size before relaxing)
- .debug_str     0x0000ee5a        0x0 ./lib/uart/uart1_init.o
+ .debug_str     0x0000e96b        0x0 ./src/ee_printf.o
+                               0xbb68 (size before relaxing)
+ .debug_str     0x0000e96b        0x0 ./lib/uart/uart1_init.o
                                0xb4fa (size before relaxing)
- .debug_str     0x0000ee5a        0x0 ./lib/uart/uart1_printulonglong.o
+ .debug_str     0x0000e96b        0x0 ./lib/uart/uart1_printulonglong.o
                                0xb4bc (size before relaxing)
- .debug_str     0x0000ee5a        0x0 ./lib/uart/uart1_putc.o
+ .debug_str     0x0000e96b        0x0 ./lib/uart/uart1_putc.o
                                0xbd47 (size before relaxing)
- .debug_str     0x0000ee5a        0x0 ./lib/uart/uart1_puts.o
+ .debug_str     0x0000e96b        0x0 ./lib/uart/uart1_puts.o
                                0xbd0a (size before relaxing)
- .debug_str     0x0000ee5a        0x0 ./lib/syscalls/sys_exit.o
+ .debug_str     0x0000e96b        0x0 ./lib/syscalls/sys_exit.o
                                0x2a01 (size before relaxing)
- .debug_str     0x0000ee5a        0x0 ./lib/csr/csr_get_cycle.o
+ .debug_str     0x0000e96b        0x0 ./lib/csr/csr_get_cycle.o
                                0x394b (size before relaxing)
- .debug_str     0x0000ee5a        0x0 ./lib/csr/csr_get_instret.o
+ .debug_str     0x0000e96b        0x0 ./lib/csr/csr_get_instret.o
                                0x394d (size before relaxing)
- .debug_str     0x0000ee5a        0x0 ./crt/startup.o
+ .debug_str     0x0000e96b        0x0 ./crt/startup.o
                                0x82a6 (size before relaxing)
- .debug_str     0x0000ee5a        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(adddf3.o)
+ .debug_str     0x0000e96b        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(adddf3.o)
                                 0x2c3 (size before relaxing)
- .debug_str     0x0000ee5a        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(divdf3.o)
+ .debug_str     0x0000e96b        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(divdf3.o)
                                 0x385 (size before relaxing)
- .debug_str     0x0000ee5a        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(eqdf2.o)
+ .debug_str     0x0000e96b        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(eqdf2.o)
                                 0x1d5 (size before relaxing)
- .debug_str     0x0000ee5a        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(gedf2.o)
+ .debug_str     0x0000e96b        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(gedf2.o)
                                 0x1f9 (size before relaxing)
- .debug_str     0x0000ee5a        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(ledf2.o)
+ .debug_str     0x0000e96b        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(ledf2.o)
                                 0x1f9 (size before relaxing)
- .debug_str     0x0000ee5a        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(muldf3.o)
+ .debug_str     0x0000e96b        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(muldf3.o)
                                 0x3dd (size before relaxing)
- .debug_str     0x0000ee5a        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(fixdfsi.o)
+ .debug_str     0x0000e96b        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(fixdfsi.o)
                                 0x1d0 (size before relaxing)
- .debug_str     0x0000ee5a        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(fixunsdfsi.o)
+ .debug_str     0x0000e96b        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(fixunsdfsi.o)
                                 0x1cc (size before relaxing)
- .debug_str     0x0000ee5a        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(floatunsidf.o)
+ .debug_str     0x0000e96b        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(floatunsidf.o)
                                 0x268 (size before relaxing)
- .debug_str     0x0000ee5a        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(fixunsdfdi.o)
+ .debug_str     0x0000e96b        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(fixunsdfdi.o)
                                 0x1cc (size before relaxing)
- .debug_str     0x0000ee5a        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(floatundidf.o)
+ .debug_str     0x0000e96b        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(floatundidf.o)
                                 0x272 (size before relaxing)
- .debug_str     0x0000ee5a        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(_clz.o)
+ .debug_str     0x0000e96b        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(_clz.o)
                                 0x1d6 (size before relaxing)
- .debug_str     0x0000ee5a        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(_clzsi2.o)
+ .debug_str     0x0000e96b        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(_clzsi2.o)
                                 0x1f3 (size before relaxing)
- .debug_str     0x0000ee5a        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(subdf3.o)
+ .debug_str     0x0000e96b        0x0 C:/Users/jesse/AppData/Roaming/xPacks/@xpack-dev-tools/riscv-none-elf-gcc/15.2.0-1.1/.content/bin/../lib/gcc/riscv-none-elf/15.2.0/rv32im/ilp32\libgcc.a(subdf3.o)
                                 0x2c3 (size before relaxing)
 
 .debug_line_str
                 0x00000000     0x1103
  .debug_line_str
                 0x00000000     0x1103 ./src/core_list_join.o
-                                0x47e (size before relaxing)
+                                0x48f (size before relaxing)
  .debug_line_str
                 0x00001103        0x0 ./src/core_main.o
-                                0x474 (size before relaxing)
+                                0x485 (size before relaxing)
  .debug_line_str
                 0x00001103        0x0 ./src/core_matrix.o
-                                0x478 (size before relaxing)
+                                0x489 (size before relaxing)
  .debug_line_str
                 0x00001103        0x0 ./src/core_portme.o
-                                0x478 (size before relaxing)
+                                0x489 (size before relaxing)
  .debug_line_str
                 0x00001103        0x0 ./src/core_state.o
-                                0x481 (size before relaxing)
+                                0x492 (size before relaxing)
  .debug_line_str
                 0x00001103        0x0 ./src/core_util.o
-                                0x474 (size before relaxing)
+                                0x485 (size before relaxing)
  .debug_line_str
                 0x00001103        0x0 ./src/cvt.o
                                 0x2ca (size before relaxing)
  .debug_line_str
                 0x00001103        0x0 ./src/ee_printf.o
-                                0x47f (size before relaxing)
+                                0x490 (size before relaxing)
  .debug_line_str
                 0x00001103        0x0 ./lib/uart/uart1_init.o
                                 0x466 (size before relaxing)

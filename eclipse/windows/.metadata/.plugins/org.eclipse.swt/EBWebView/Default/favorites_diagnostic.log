@@ -79,3 +79,13 @@
 2026-11-23 12:26:13.506: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-11-23 12:26:13.506: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-11-23 12:31:25.102: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-30 13:02:54.732: [INFO] CurrentProfilePath: D:\PROJECTS\RISCVDEV\thuas-riscv\eclipse\windows\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-30 13:02:54.732: [INFO] Profiles total count: 1
+2026-11-30 13:02:54.732: [INFO] Profile: name=Profile 1 path=D:\PROJECTS\RISCVDEV\thuas-riscv\eclipse\windows\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-23T12:26:37.066Z
+2026-11-30 13:02:54.732: [INFO] LastUsedProfileDir: D:\PROJECTS\RISCVDEV\thuas-riscv\eclipse\windows\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-30 13:02:54.732: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\PROJECTS\RISCVDEV\thuas-riscv\eclipse\windows\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-23T12:26:37.066Z
+2026-11-30 13:02:54.732: [INFO] OnDoneLoading sync enabled: 0
+2026-11-30 13:02:54.732: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-30 13:02:54.732: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-30 13:02:54.732: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-30 13:08:47.007: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

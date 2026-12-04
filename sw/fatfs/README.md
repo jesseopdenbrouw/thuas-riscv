@@ -7,6 +7,9 @@ Implementation of FATFS for THUAS RISC-V processor
 This is a implementation of the FATFS library found at
 [http://elm-chan.org/fsw/ff/00index_e.html](http://elm-chan.org/fsw/ff/00index_e.html).
 
+The implementation is tested on a DE0-CV board from Terasic.
+The SD card header is accessed via SPI2.
+
 The implementation currently supports:
 
 * SD card: tested with 32 GB SDHC card

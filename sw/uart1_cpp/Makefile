@@ -49,11 +49,11 @@ $(CRT):
 
 # Compile all C++ files
 %.o: %.cpp $(HFILES) $(COMMON_FILE)
-	$(CXX) $(CFLAGS) -c $< -o $@ -std=gnu++11 -fno-threadsafe-statics
+	$(CXX) $(CFLAGS) -c $< -o $@ -std=gnu++11 -fno-threadsafe-statics -fno-exceptions
 
 # Build the target
 $(TARGET).elf: $(OBJS) $(HFILES) $(COMMON_FILE)
-	$(CXX) -o $(TARGET).elf $(OBJS) $(LDFLAGS) -std=gnu++11 -fno-threadsafe-statics
+	$(CXX) -o $(TARGET).elf $(OBJS) $(LDFLAGS) -std=gnu++11 -fno-threadsafe-statics -fno-exceptions
 	$(OBJCOPY) -O srec $(TARGET).elf $(TARGET).srec
 	$(SREC2VHDL) -wf $(TARGET).srec $(TARGET).vhd
 	$(SIZE) $(TARGET).elf

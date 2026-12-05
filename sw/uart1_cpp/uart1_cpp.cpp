@@ -3,8 +3,6 @@
  *
 */
 
-#include <cstdio>
-
 #include <thuasrv32.h>
 
 #ifndef F_CPU
@@ -25,18 +23,19 @@ class Uart
 		Uart &operator=(Uart const &) = delete;
 		static Uart& getUart1(uint32_t baudrate);
 		void print(const char* s) const;
-		void print(const char c) const;
-		void print(const int i) const;
+		void print(char c) const;
+		void print(int i) const;
+		void print(uint32_t uv) const;
 };
 
 /* UART1 class */
 class Uart1: public Uart
 {
 	private:
-		explicit Uart1(uint32_t baudrate);
+		Uart1(uint32_t baudrate);
     	friend class Uart;
 	protected:
-		virtual void putc(char c) const override;
+		void putc(char c) const override;
 };
 
 /* Generic init code */
@@ -51,22 +50,23 @@ Uart& Uart::getUart1(uint32_t baudrate)
 	return uart1;
 }
 
+/* Initialisation of the UART1 peripheral */
 Uart1::Uart1(uint32_t baudrate)
 {
 	uint32_t speed = csr_read(0xfc1);
 	speed = (speed == 0) ? F_CPU : speed;
-	UART1->BAUD = speed/baudrate - 1;
+	UART1->BAUD = (baudrate == 0) ? 0 : speed/baudrate - 1;
 	UART1->CTRL = UART_CTRL_EN;
 }
 
 /* Prints a character to the UART1 */
 void Uart1::putc(char c) const
 {
-        /* Transmit data */
-        UART1->DATA = (uint8_t) c;
+	/* Transmit data */
+	UART1->DATA = (uint8_t) c;
                 
-        /* Wait for transmission end */
-        while ((UART1->STAT & UART_STAT_TC) == 0);
+	/* Wait for transmission end */
+	while ((UART1->STAT & UART_STAT_TC) == 0);
 }
 
 /* Prints a string */
@@ -82,25 +82,67 @@ void Uart::print(const char *s) const
 }
 
 /* Prints a character */
-void Uart::print(const char c) const
+void Uart::print(char c) const
 {
 	putc(c);
 }
 
-/* Prints an integer */
-void Uart::print(const int i) const
+/* Prints a signed integer */
+void Uart::print(int v) const
 {
-	printdec(i);
+	char buf[12] = { 0 };
+	uint32_t uv;
+	int i = 11;
+
+	if (v == 0) {
+		putc('0');
+		return;
+	} else if (v < 0) {
+		putc('-');
+		uv = -v;
+	} else {
+		uv = v;
+	}
+
+	while (uv > 0) {
+		char c = (uv % 10) + '0';
+		i--;
+		buf[i] = c;
+		uv /= 10;
+	}
+	print(buf + i);
+}
+
+/* Prints an unsigned integer */
+void Uart::print(uint32_t uv) const
+{
+	char buf[12] = { 0 };
+	int i = 11;
+
+	if (uv == 0) {
+		putc('0');
+		return;
+	}
+
+	while (uv > 0) {
+		char c = (uv % 10) + '0';
+		i--;
+		buf[i] = c;
+		uv /= 10;
+	}
+	print(buf + i);
 }
 
 int main(void)
 {
-	Uart& uart1 = Uart::getUart1(115200);
+	Uart& uart1 = Uart::getUart1(BAUD_RATE);
 
 	uart1.print("Hello using C++\r\n");
 	uart1.print('@');
 	uart1.print("\r\n");
 	uart1.print(1234567);
+	uart1.print("\r\n");
+	uart1.print(0xffffffffUL);
 	uart1.print("\r\n");
 }
 

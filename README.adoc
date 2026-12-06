@@ -43,7 +43,7 @@ The design can be equipped with bootloader and/or on-chip debugger
 hardware. The bootloader can
 be used without the on-chip debugger to upload executables
 to the processor. The on-chip debugger can be used with
-OpenOCD, GDB and Eclipse-CDT.
+OpenOCD, GDB and Eclipse-CDT via a standard 4-wire JTAG port.
 
 (There is also a https://github.com/jesseopdenbrouw/thuas-riscv-5stage[5-stage pipelined SoC].)
  

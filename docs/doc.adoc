@@ -15,6 +15,8 @@ This documents describes a 32-bit RISC-V SoC in VHDL. The SoC executes the RV32I
 
 The SoC has a three-stage pipelined core and executes each instruction in three clock cycles, but the next instructions are fetched and decoded while the current instruction is executed. Jump/branches taken require three clock cycles. Memory reads need three clock cycles, writes take two clock cycles, except for I/O where writes take three clock cycles. This core also has a basic Control and Status Registers (CSR) set, suitable to handle traps, and a hardware integer multiplier/divider.
 
+The SoC is programmable via a selectable bootloader and/or a selectable on-chip debugger using a standard 4-wire JTAG port.
+
 This is work in progress. Things will certainly change in the future.
 
 :sectnums:

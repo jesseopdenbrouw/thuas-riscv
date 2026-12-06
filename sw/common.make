@@ -23,6 +23,7 @@ OPENOCD = openocd
 # Common settings of flags
 CFLAGS = -g -O2 -Wall -DF_CPU=$(F_CPU) -DBAUD_RATE=$(BAUD_RATE) -DPROG_NAME=$(PROG_NAME) -I$(INCPATH) $(MARCHABISTRING)
 LDFLAGS = -g -lm -Wall -nostartfiles -T $(LD_SCRIPT) $(LIBTHUASRV32STRING) $(MARCHABISTRING) $(SPECSSTRING) $(MORE_LINKER_FLAGS) -Wl,--gc-sections
+CXXFLAGS = -std=gnu++11 -fno-rtti -fno-threadsafe-statics -fno-exceptions -fno-inline
 
 # The clock frequency of the system
 ifndef F_CPU

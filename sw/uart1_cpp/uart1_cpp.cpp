@@ -25,7 +25,8 @@ class Uart
 		void print(const char* s) const;
 		void print(char c) const;
 		void print(int i) const;
-		void print(uint32_t uv) const;
+		enum num_sys { DEC, HEX };
+		void print(uint32_t uv, enum num_sys ns) const;
 };
 
 /* UART1 class */
@@ -94,6 +95,7 @@ void Uart::print(int v) const
 	uint32_t uv;
 	int i = 11;
 
+
 	if (v == 0) {
 		putc('0');
 		return;
@@ -114,10 +116,18 @@ void Uart::print(int v) const
 }
 
 /* Prints an unsigned integer */
-void Uart::print(uint32_t uv) const
+void Uart::print(uint32_t uv, enum num_sys ns = DEC) const
 {
+	const static char digits[] = "0123456789abcdef";
+	uint32_t radix = 10;
 	char buf[12] = { 0 };
 	int i = 11;
+
+	switch (ns) {
+		case DEC : radix = 10; break;
+		case HEX : radix = 16; break;
+		default  : radix = 10; break;
+	}
 
 	if (uv == 0) {
 		putc('0');
@@ -125,10 +135,11 @@ void Uart::print(uint32_t uv) const
 	}
 
 	while (uv > 0) {
-		char c = (uv % 10) + '0';
+		//char c = (uv % 10) + '0';
+		char c = digits[uv % radix];
 		i--;
 		buf[i] = c;
-		uv /= 10;
+		uv /= radix;
 	}
 	print(buf + i);
 }
@@ -143,6 +154,8 @@ int main(void)
 	uart1.print(1234567);
 	uart1.print("\r\n");
 	uart1.print(0xffffffffUL);
+	uart1.print("\r\n");
+	uart1.print(0xffffffffUL, Uart::HEX);
 	uart1.print("\r\n");
 }
 

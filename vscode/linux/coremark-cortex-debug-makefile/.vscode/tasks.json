@@ -1,0 +1,76 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "RISC-V: Build CoreMark (Makefile)",
+            "type": "process",
+            "command": "make",
+            "args": ["all"],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": "$gcc"
+        },
+        {
+            "label": "RISC-V: Clean CoreMark (Makefile)",
+            "type": "process",
+            "command": "make",
+            "args": ["clean"],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "RISC-V: Start OpenOCD",
+            "type": "process",
+            "command": "openocd",
+            "args": [
+                "-c",
+                "bindto 127.0.0.1",
+                "-f",
+                "${workspaceFolder}/etc/openocd.cfg"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "isBackground": true,
+            "problemMatcher": {
+                "owner": "openocd",
+                "pattern": {
+                    "regexp": "^$"
+                },
+                "background": {
+                    "beginsPattern": "Listening on port \\d+ for gdb connection",
+                    "endsPattern": "Target HALTED\\. Ready for remote connections\\."
+                }
+            }
+        },
+        {
+            "label": "RISC-V: Prepare OpenOCD Debug Session",
+            "dependsOn": [
+                "RISC-V: Build CoreMark (Makefile)",
+                "RISC-V: Start OpenOCD"
+            ],
+            "dependsOrder": "sequence",
+            "problemMatcher": []
+        },
+        {
+            "label": "RISC-V: Stop OpenOCD (GDB)",
+            "type": "process",
+            "command": "riscv32-unknown-elf-gdb",
+            "args": [
+                "-batch",
+                "-ex",
+                "target remote localhost:3333",
+                "-ex",
+                "monitor shutdown"
+            ],
+            "problemMatcher": []
+        }
+    ]
+}

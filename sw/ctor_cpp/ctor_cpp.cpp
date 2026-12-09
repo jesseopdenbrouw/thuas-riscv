@@ -1,9 +1,6 @@
 /*
  * ctor_cpp.cpp -- test if constructors are called before main
  *
- * note: implementing destructors create a binary that is to big
- * to fit in the ROM.
- *
  */
 
 
@@ -16,18 +13,28 @@
 #define BAUD_RATE (115200UL)
 #endif
 
+/* Fake DSO handle */
+extern "C" {
+    void *__dso_handle = nullptr;
+}
+
 class myClass {
 	public:
-	myClass() {
-		i = 5;
-		k = 3;
-		j = 3.14;
-		uart1_init(BAUD_RATE, UART_CTRL_EN);
-		uart1_puts((char *) "Constructor myClass called\r\n");
-	}
-	int getI(void) {
-		return i;
-	}
+		myClass() {
+			i = 5;
+			k = 3;
+			j = 3.14;
+			uart1_init(BAUD_RATE, UART_CTRL_EN);
+			uart1_puts((char *) "Constructor myClass called\r\n");
+		}
+
+		~myClass() {
+			uart1_puts((char *) "Destructor myClass called\r\n");
+		}
+
+		int getI(void) {
+			return i;
+		}
 
 	private:
 		int i;
@@ -35,7 +42,7 @@ class myClass {
 		double j;
 };
 
-myClass x, y;
+myClass x, y, z;
 
 int main(void)
 {

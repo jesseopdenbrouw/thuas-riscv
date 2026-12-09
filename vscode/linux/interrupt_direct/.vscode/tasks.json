@@ -27,6 +27,16 @@
             "problemMatcher": []
         },
         {
+            "label": "RISC-V: Clean",
+            "type": "process",
+            "command": "rm",
+            "args": [
+                "-rf",
+                "${workspaceFolder}/build"
+            ],
+            "problemMatcher": []
+        },
+        {
             "label": "RISC-V: Build",
             "type": "process",
             "command": "riscv32-unknown-elf-gcc",

@@ -38,7 +38,7 @@ uint64_t csr_get_mhpmcounter9(void);
 /* https://github.com/torvalds/linux/blob/master/arch/riscv/include/asm/csr.h */
 #define csr_read(csr)  			     		\
 ({											\
-	register uint32_t __v;					\
+	uint32_t __v;							\
 	__asm__ __volatile__ ("csrr %0, " #csr	\
 						  : "=r" (__v) :	\
 						  : "memory");		\
@@ -96,10 +96,15 @@ uint64_t csr_get_mhpmcounter9(void);
 	__v;											\
 })
 
+
+/* Addresses of mxhw and mxspeed */
+#define CSR_MXHW_ADDR      (0xfc0)
+#define CSR_MXSPEED_ADDR   (0xfc1)
+
 /* mxhw CSR */
 #define CSR_MXHW_GPIOA     (1 << 0)
-#define CSR_MXHW_FASTMEM   (1 << 2)
-#define CSR_MXHW_ZBKB      (1 << 3)
+#define CSR_MXHW_ZBKB      (1 << 2)
+#define CSR_MXHW_FASTMEM   (1 << 3)
 #define CSR_MXHW_UART1     (1 << 4)
 #define CSR_MXHW_UART2     (1 << 5)
 #define CSR_MXHW_I2C1      (1 << 6)
@@ -108,6 +113,8 @@ uint64_t csr_get_mhpmcounter9(void);
 #define CSR_MXHW_SPI2      (1 << 9)
 #define CSR_MXHW_TIMER1    (1 << 10)
 #define CSR_MXHW_TIMER2    (1 << 11)
+#define CSR_MXHW_ONEWIRE1  (1 << 12)
+#define CSR_MXHW_TIME      (1 << 15)`
 #define CSR_MXHW_MULDIV    (1 << 16)
 #define CSR_MXHW_FASTDV    (1 << 17)
 #define CSR_MXHW_BOOT      (1 << 18)

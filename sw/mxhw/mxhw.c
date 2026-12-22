@@ -44,6 +44,7 @@ int main(void)
 	uart1_printf("has SPI2: %s\r\n", (hw & CSR_MXHW_SPI2) ? "yes" : "no");
 	uart1_printf("has TIMER1: %s\r\n", (hw & CSR_MXHW_TIMER1) ? "yes" : "no");
 	uart1_printf("has TIMER2: %s\r\n", (hw & CSR_MXHW_TIMER2) ? "yes" : "no");
+	uart1_printf("has ONEWIRE1: %s\r\n", (hw & CSR_MXHW_ONEWIRE1) ? "yes" : "no");
 	uart1_printf("has multiply/divide: %s\r\n", (hw & CSR_MXHW_MULDIV) ? "yes" : "no");
 	uart1_printf("has fast divide: %s\r\n", (hw & CSR_MXHW_FASTDV) ? "yes" : "no");
 	uart1_printf("has bootloader: %s\r\n", (hw & CSR_MXHW_BOOT) ? "yes" : "no");

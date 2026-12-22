@@ -756,7 +756,8 @@ In the created directory, you will see the following directories:
 `sim` -- Project for simulating the design. +
 `openocd` -- OpenOCD configuration file + SVD file. +
 `rtl` -- the VHDL description(s). +
-`sw` -- Sample software programs, linker script, library and startup files.
+`sw` -- Sample software programs, linker script, library and startup files. +
+`vscode` -- Projects using Visual Studio Code.
 
 Change directory to `sw`. Make sure the RISC-V C compiler is available and is in your path environment variable. Customize the file `common.make`. Now enter the command `make`. It will compile all programs and the support programs `srec2vhdl`, `srec2mif`  and `upload`. To clean up the programs, issue the command `make clean`.
 

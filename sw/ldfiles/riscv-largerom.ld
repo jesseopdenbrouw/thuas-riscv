@@ -10,8 +10,8 @@ ENTRY( _start )
 MEMORY
 {
    ROM (rx)  : ORIGIN = 0x00000000, LENGTH = 128K
-   RAM (rw)  : ORIGIN = 0x20000000, LENGTH = 32K
-   IO (rw)   : ORIGIN = 0xf0000000, LENGTH = 4K
+   RAM (rw)  : ORIGIN = 0x20000000, LENGTH =  32K
+   IO (rw)   : ORIGIN = 0xf0000000, LENGTH =   4K
 }
 
 /* Stack pointer global symbol. Stack size for
@@ -107,12 +107,12 @@ SECTIONS
     *(.sdata)
     *(.sdata.*)
     . = ALIGN(4);
-  } >RAM AT>ROM
+  } >RAM AT>ROM :RA 
     . = ALIGN(4);
     _edata = .;
 
   . = ALIGN(4);
-  .bss :
+  .bss (NOLOAD) :
   {
     /* This is used by the startup in order to initialize the .bss section */
     _sbss = .;         /* define a global symbol at bss start */
@@ -124,8 +124,7 @@ SECTIONS
 
     . = ALIGN(4);
     _ebss = .;         /* define a global symbol at bss end */
-  } >RAM AT>RAM
-
+  } >RAM :NONE
 
   /* End of uninitialized data segment (used by syssbrk.c for heap) */
   PROVIDE( end = . );

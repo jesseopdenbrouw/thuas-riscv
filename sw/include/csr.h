@@ -97,10 +97,6 @@ uint64_t csr_get_mhpmcounter9(void);
 })
 
 
-/* Addresses of mxhw and mxspeed */
-#define CSR_MXHW_ADDR      (0xfc0)
-#define CSR_MXSPEED_ADDR   (0xfc1)
-
 /* mxhw CSR */
 #define CSR_MXHW_GPIOA     (1 << 0)
 #define CSR_MXHW_ZBKB      (1 << 2)

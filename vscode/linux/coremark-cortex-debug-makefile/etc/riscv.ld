@@ -136,3 +136,4 @@ SECTIONS
 }
 
 ASSERT(_ebss <= __stack_pointer$ - __stack_size, "RAM overflow: data/bss overlaps stack")
+

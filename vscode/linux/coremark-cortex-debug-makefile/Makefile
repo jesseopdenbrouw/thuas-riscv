@@ -32,3 +32,4 @@ $(TARGET): $(OBJECTS) etc/riscv.ld lib/libthuasrv32.a \
 
 clean:
 	rm -f $(TARGET) $(OBJECTS)
+	rm -rf build

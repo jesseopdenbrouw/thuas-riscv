@@ -13,7 +13,7 @@ The bootloader is located at address 0x10000000. The bootloader
 is able to load an S-record file into the ROM at address
 0x00000000 using the `upload` program. By default, the
 bootloader is disabled. The on-chip debugger is compatible
-with OpenOCD, GDB, Eclipse-CDT and VS Code. By default,r
+with OpenOCD, GDB, Eclipse-CDT and VS Code. By default,
 the on-chip debugger is enabled.
 
 == On-chip Debugger

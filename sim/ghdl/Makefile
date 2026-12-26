@@ -6,14 +6,14 @@
 # make run - compiles and simulates the VHDL code
 #
 # Note: ghdl logs all signals so the wave file will become
-#       very big with simulation times > 1 ms
+#       very big with simulation times > 10 ms
 #
 
 
 BUILDDIR = build
 VHDLDIR = ../../rtl/thuas-riscv
 TOPLEVEL = tb_riscv
-RUNTIME = 1ms
+RUNTIME = 10ms
 
 GHDL = ghdl
 GTKWAVE = gtkwave

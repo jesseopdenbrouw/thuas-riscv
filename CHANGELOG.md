@@ -94,4 +94,5 @@ All dates are in dd.mm.yyyy format.
 | 25.10.2026 | 1.1.5.5  | [onewire] Added bit transmission to support scanning the bus for attached devices | |
 | 31.10.2026 | 1.1.5.6  | [onewire] fix reading PCIE bit from control register | |
 | 14.10.2026 | 1.1.5.7  | [gpio/...] implement selectable open-drain outputs | |
+| 26.12.2026 | 1.1.5.8  | [core] fixed a serious bug when writing to register x0 (zero) from the MD unit, fixed a corner case bug in the 1-bit divider | |
 

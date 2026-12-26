@@ -211,7 +211,7 @@ signal ex_wb : ex_wb_type;
 -- The registers
 type regs_array_type is array (0 to NUMBER_OF_REGISTERS-1) of data_type;
 -- After reconfiguration, all the registers are loaded with null-bits
-constant reg_contents : regs_array_type := (  (others => (others => '0')) );
+constant reg_contents : regs_array_type := (others => (others => '0'));
 -- Quartus will not generate RAM blocks for registers when they are in a record
 -- Also, Quartus will not generate RAM blocks when one set of registers is to be copied three times
 signal regs_rs1 : regs_array_type := reg_contents;
@@ -970,7 +970,9 @@ begin
                     -- be interrupted by trap.
                     if md.ready = '1' then
                         id_ex.pc_op <= pc_incr;
-                        id_ex.rd_en <= '1';
+                        if id_ex.rd /= "00000" then
+                            id_ex.rd_en <= '1';
+                        end if;
                     end if;
                     control.wfi_request <= '0';
                 else
@@ -2294,7 +2296,7 @@ begin
                             when others =>
                                 -- Do the division
                                 if md.buf(62 downto 31) >= md.divisor then 
-                                    md_buf1 <= '0' & (md.buf(61 downto 31) - md.divisor(30 downto 0)); 
+                                    md_buf1 <= md.buf(62 downto 31) - md.divisor(31 downto 0); 
                                     md_buf2 <= md_buf2(30 downto 0) & '1'; 
                                 else 
                                     md.buf <= md.buf(62 downto 0) & '0'; 
